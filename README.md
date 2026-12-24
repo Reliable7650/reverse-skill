@@ -38,6 +38,10 @@
   🌐 <a href="README_zh.md">中文</a>
 </p>
 
+<p align="center">
+  <a href="https://x.com/Womanhood1877"><img alt="Fork contact on X · @Womanhood1877" src="https://img.shields.io/badge/Fork%20contact-%40Womanhood1877-18181B?style=flat-square&amp;logo=x&amp;logoColor=white&amp;labelColor=27272A"></a>
+</p>
+
 <br/>
 
 <a id="about"></a>
